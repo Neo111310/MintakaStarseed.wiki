@@ -1,2 +1,2 @@
-# Geheimes wissen der Narzisten
-So können wir einfach mit einem Wiki Starten ohne Geld zu zahlen
+# Geheimes wissen der Wissenden
+Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was keiner weis ...
