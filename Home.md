@@ -2,5 +2,6 @@
 Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was keiner weis ...
 ## Da gehts schon Los
 Noch mehr Text
-# Und wieder eine Überschrift
-Ja juhuuu
+# Kräuter Pflanzen und Mehr
+- [Brenesseln Essbar machen](https://github.com/Neo111310/MintakaStarseed/wiki/Brenesseln-Essfertig-machen)
+- [Löwenzahn Tinktur](https://github.com/Neo111310/MintakaStarseed/wiki/L%C3%B6wenzahn-Tinktur)
