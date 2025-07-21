@@ -1,5 +1,7 @@
 # Geheimes Wissen der Wissenden
 Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was keiner weis ...
+## Was dir gut Tut
+- [4 Elemente Meditation](https://www.youtube.com/watch?v=faeHdBZJLyk)
 ## Wissen über dies und das
 - [Salz Geheimes Wissen](https://github.com/Neo111310/MintakaStarseed/wiki/Salz,-eine-VERBOTENE-SPIRITUELLE-WAFFE)
 - [Binaurale Beats - Hiurnwellen](https://github.com/Neo111310/MintakaStarseed/wiki/binaurale-beats-erklaert.md)
