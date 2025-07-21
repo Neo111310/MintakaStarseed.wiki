@@ -1,7 +1,7 @@
 Ein Original von https://daserwachendervalkyrjar.wordpress.com/2014/08/14/woher-kamen-die-ahnen-der-slawen-und-der-arier/
 # Woher kamen die Ahnen der Slaven und Arier
 
-** Heutzutage gibt es die Meinung, dass die gegenwärtige Geschichte der Slawen und Arier mit der Christianisierung von Russia anfängt.**\
+**Heutzutage gibt es die Meinung, dass die gegenwärtige Geschichte der Slawen und Arier mit der Christianisierung von Russia anfängt.**\
 Es ist so als ob vor diesem Ereignis keine Slawen und Arier existierten, ob wohl der Mensch sich bereits fortpflanzte, das Territorium bewohnte und  eine Spur in Form vom Glaubenssystemen hinterlies. Der Schrift, der Sprache, der Richtlinien, welche die Wechselbeziehungen des Stammes regulieren,. die architektonischen Bauten, die Rituale, die Sagen und Legenden.\
 Aus der Hypothese der Zeitgeschichte ist die Schrift und die Grammatik aus Griechenland, das Recht — aus Rom, die Religion — aus Judäa zu den Slawen und Arienrn gekommen.\
 Das slawische Thema hebend, ist das erste, womit die Slawen das Heidentum verbinden, d.h. der Heide ist ein Vertreter des fremden unbekannten Glaubens.\
