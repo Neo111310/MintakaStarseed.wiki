@@ -8,13 +8,14 @@ Wermuttee wird häufig bei **Magen-Darm-Beschwerden, Appetitlosigkeit und Verdau
 
 Zusammengefasst: **Ja, Wermuttee ist ein bewährtes Hausmittel und kann aus Wermutkraut unkompliziert zubereitet werden** – jedoch in Maßen wegen seines bitteren und potenziell wirkstoffreichen Inhalts[[1](https://rezepte.utopia.de/wermuttee-rezept-wirkung-und-nebenwirkungen-14947)][[2](https://www.edel-kraut.de/bio-wermut-tee-wermutkraut)][[8](https://www.mein-schoener-garten.de/lifestyle/gesund-leben/wermuttee-79573)][[9](https://www.gesundheit.de/lexika/heilpflanzen-lexikon/wermut-dosierung-id215148/)].
 
-[1] https://rezepte.utopia.de/wermuttee-rezept-wirkung-und-nebenwirkungen-14947
-[2] https://www.edel-kraut.de/bio-wermut-tee-wermutkraut
-[3] https://www.kochenohne.de/rezept/magen-heiltee-mit-wermut/
-[4] https://www.drogerie-pfeiffer.at/index.php/drogerie/157/pfeiffer-wermuttee-detail
-[5] https://www.ahorn24.de/shop/apo/arzneimittel/sonstige/medizinische-tees/wermuttee-100-gramm.html
-[6] https://www.servus.com/a/n/wermut-tee-wermutstropfen-rezept
-[7] https://www.lubera.com/at/gartenbuch/wermut-anbauen-wirkung-p2872
-[8] https://www.mein-schoener-garten.de/lifestyle/gesund-leben/wermuttee-79573
-[9] https://www.gesundheit.de/lexika/heilpflanzen-lexikon/wermut-dosierung-id215148/
-[10] https://www.apotheken-umschau.de/medikamente/beipackzettel/wermutkraut-tee-4453922.html
+[1] https://rezepte.utopia.de/wermuttee-rezept-wirkung-und-nebenwirkungen-14947 \
+[2] https://www.edel-kraut.de/bio-wermut-tee-wermutkraut \
+[3] https://www.kochenohne.de/rezept/magen-heiltee-mit-wermut/ \
+[4] https://www.drogerie-pfeiffer.at/index.php/drogerie/157/pfeiffer-wermuttee-detail \
+[5] https://www.ahorn24.de/shop/apo/arzneimittel/sonstige/medizinische-tees/wermuttee-100-gramm.html \
+[6] https://www.servus.com/a/n/wermut-tee-wermutstropfen-rezept \
+[7] https://www.lubera.com/at/gartenbuch/wermut-anbauen-wirkung-p2872 \
+[8] https://www.mein-schoener-garten.de/lifestyle/gesund-leben/wermuttee-79573 \ 
+
+[9] https://www.gesundheit.de/lexika/heilpflanzen-lexikon/wermut-dosierung-id215148/ \
+[10] https://www.apotheken-umschau.de/medikamente/beipackzettel/wermutkraut-tee-4453922.html \
