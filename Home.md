@@ -5,6 +5,7 @@ Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was k
 ## Wissen über dies und das
 - [Salz Geheimes Wissen](https://github.com/Neo111310/MintakaStarseed/wiki/Salz,-eine-VERBOTENE-SPIRITUELLE-WAFFE)
 - [Binaurale Beats - Hirnwellen](https://github.com/Neo111310/MintakaStarseed/wiki/binaurale-beats-erklaert)
+- [13 Sternzeichen](https://github.com/Neo111310/MintakaStarseed/wiki/13-Sternzeichen)
 ## Kräuter Pflanzen und mehr
 - [Brenesseln Essbar machen](https://github.com/Neo111310/MintakaStarseed/wiki/Brenesseln-Essfertig-machen)
 - [Löwenzahn Tinktur](https://github.com/Neo111310/MintakaStarseed/wiki/L%C3%B6wenzahn-Tinktur)
