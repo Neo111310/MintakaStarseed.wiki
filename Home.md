@@ -21,4 +21,4 @@ Bankverbindung:\
 Bank: N26 Bank GmbH\
 Konto Inhaber: Martin Jestl\
 IBAN: DE72 1001 1001 2627 2687 38\
-BIC: NTSBDEB1XXX\
+BIC: NTSBDEB1XXX
