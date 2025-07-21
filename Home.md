@@ -12,7 +12,7 @@ Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was k
 - [Der Admin auf Telegram](https://t.me/DerDrachenHueter)
 # Spenden
 Spenden dankend an:\
-Bitte als Verwendungszweck Spende Angeben\
+Bitte als Verwendungszweck **"Spende"** Angeben\
 Bankverbindung:\
 Bank: N26 Bank GmbH\
 Konto Inhaber: Martin Jestl\
