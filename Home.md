@@ -7,7 +7,7 @@ Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was k
 - [Löwenzahn Tinktur](https://github.com/Neo111310/MintakaStarseed/wiki/L%C3%B6wenzahn-Tinktur)
 - [Wermutkraut Tee](https://github.com/Neo111310/MintakaStarseed/wiki/Wermutkraut-Tee)
 # Infos und Links zum Admin
-- [Telegram Kanal "Spirit & Sience"}(https://t.me/spiritandsiencekanal)
+- [Telegram Kanal "Spirit & Sience"](https://t.me/spiritandsiencekanal)
 - [Drachenakademie Webseite](https://drachenakademie.com)
 - [Der Admin auf Telegram](https://t.me/DerDrachenHueter)
 # Spenden
