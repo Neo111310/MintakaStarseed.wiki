@@ -1,4 +1,4 @@
-# Geheimes wissen der Wissenden
+# Geheimes Wissen der Wissenden
 Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was keiner weis ...
 ## Wissen über dies und das
 - [Salz Geheimes Wissen](https://github.com/Neo111310/MintakaStarseed/wiki/Salz,-eine-VERBOTENE-SPIRITUELLE-WAFFE)
