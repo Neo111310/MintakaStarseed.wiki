@@ -2,7 +2,10 @@
 
 ## Allgemeines
 
-Ambeth (auch Anbeth genannt) ist die Erdmutter. Wilbeth wird mit dem Mond und Borbeth mit der Sonne in Verbindung gebracht. Diese Triade stammt aus dem keltisch-alpenländischen Raum und wird auch als die „heiligen drei Madln“ bezeichnet
+Ambeth (auch Anbeth genannt) ist die Erdmutter. Wilbeth wird mit dem Mond und Borbeth mit der Sonne in Verbindung gebracht. Diese Triade stammt aus dem keltisch-alpenländischen Raum und wird auch als die „heiligen drei Madln“ bezeichnet\
+
+<img width="216" height="331" alt="Die-Heiligen-3-Madln" src="https://github.com/user-attachments/assets/fd468288-29b4-4d4b-8e8d-ea5593dd9716" />
+
 
 [Gute Beschreibung](https://artedea.net/bethen-die-heiligen-drei-madln/)
 
