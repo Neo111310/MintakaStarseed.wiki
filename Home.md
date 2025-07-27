@@ -10,6 +10,7 @@ Hier wird in kürze eine Wissensdatenbank entstehen zum Umfassenden wissen was k
 - [Das Hexenmandat](https://github.com/Neo111310/MintakaStarseed/wiki/Das-Hexenmandat)
 - [Die 3 Schwewstern, der anfang von allem](https://github.com/Neo111310/MintakaStarseed/wiki/Die-3-Schwestern)
 - [Theorie der Dummheit](https://github.com/Neo111310/MintakaStarseed/wiki/Theorie-der-Dummheit)
+- [Taror dies und das](https://github.com/Neo111310/MintakaStarseed/wiki/Tarot-kleinigkeiten)
 ## Kräuter Pflanzen und mehr
 - [Brenesseln Essbar machen](https://github.com/Neo111310/MintakaStarseed/wiki/Brenesseln-Essfertig-machen)
 - [Löwenzahn Tinktur](https://github.com/Neo111310/MintakaStarseed/wiki/L%C3%B6wenzahn-Tinktur)
